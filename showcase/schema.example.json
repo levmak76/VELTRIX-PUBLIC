@@ -1,0 +1,16 @@
+{
+  "id": "sample.static-wallpaper",
+  "type": "wallpaper",
+  "title": "Sample Wallpaper",
+  "description": "Catalog example only; not a downloadable asset.",
+  "version": "1.0.0",
+  "author": "VELTRIX Community",
+  "license": "CC0-1.0",
+  "attribution": null,
+  "previewUrl": null,
+  "downloadUrl": null,
+  "sha256": null,
+  "fileSize": null,
+  "tags": ["sample"],
+  "minimumEngineVersion": "0.1.0"
+}
